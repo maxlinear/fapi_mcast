@@ -1,0 +1,27 @@
+.*
+*.o
+*.so
+*.d
+*.orig
+*.patch
+*~
+tags
+
+# Kernel module related
+*.o.*
+*.mod
+*.mod.c
+*.ko
+Module.symvers*
+*.order
+modules.builtin
+
+# Binaries
+
+# temporary files from OpenWrt
+.built*
+.configured*
+.dep_files
+.prepared*
+ipkg-*
+.pkgdir*
